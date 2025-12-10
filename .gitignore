@@ -1,0 +1,8 @@
+# Track only .cs files
+*
+!.gitignore
+!/Assets/
+!/Assets/**/
+!/Assets/**/*.cs
+/Assets/FreeReignPublishing/
+Assets/SteamManager.cs
